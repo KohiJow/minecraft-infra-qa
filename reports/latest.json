@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-28T04:33:43",
-  "duracao_s": 40.89,
+  "gerado_em": "2026-12-29T04:36:16",
+  "duracao_s": 35.25,
   "host": "servidor-de-jogos",
   "total": 41,
   "resumo": {
@@ -58,7 +58,7 @@
       "teste": "test_arquivos_nao_estao_corrompidos",
       "descricao": "Backup que não abre não é backup.",
       "estado": "passou",
-      "ms": 10.5,
+      "ms": 11.3,
       "detalhe": ""
     },
     {
@@ -67,7 +67,7 @@
       "teste": "test_backup_contem_dados_de_jogador",
       "descricao": "Backup sem playerdata não protege o progresso de ninguém.",
       "estado": "passou",
-      "ms": 40440.1,
+      "ms": 34760.7,
       "detalhe": ""
     },
     {
@@ -76,7 +76,7 @@
       "teste": "test_existe_backup_recente",
       "descricao": "Mais de 48h sem backup é falha operacional.",
       "estado": "passou",
-      "ms": 0.4,
+      "ms": 0.3,
       "detalhe": ""
     },
     {
@@ -103,7 +103,7 @@
       "teste": "test_codigo_compila",
       "descricao": "",
       "estado": "passou",
-      "ms": 66.3,
+      "ms": 64.5,
       "detalhe": ""
     },
     {
@@ -112,7 +112,7 @@
       "teste": "test_comandos_registram_em_producao",
       "descricao": "",
       "estado": "passou",
-      "ms": 40.4,
+      "ms": 40.0,
       "detalhe": ""
     },
     {
@@ -121,7 +121,7 @@
       "teste": "test_nada_definido_depois_do_entrypoint",
       "descricao": "DEFEITO REAL: comandos escritos depois de client.run() nunca",
       "estado": "passou",
-      "ms": 34.8,
+      "ms": 33.8,
       "detalhe": ""
     },
     {
@@ -130,7 +130,7 @@
       "teste": "test_sem_await_em_funcao_sincrona",
       "descricao": "DEFEITO REAL: `await` numa função que devolve bool quebrava o",
       "estado": "passou",
-      "ms": 130.8,
+      "ms": 129.2,
       "detalhe": ""
     },
     {
@@ -139,7 +139,7 @@
       "teste": "test_sem_segredo_escrito_no_codigo",
       "descricao": "Token tem de vir do ambiente, não do arquivo.",
       "estado": "passou",
-      "ms": 34.6,
+      "ms": 34.9,
       "detalhe": ""
     },
     {
@@ -148,7 +148,7 @@
       "teste": "test_indice_de_backups_publicado",
       "descricao": "",
       "estado": "passou",
-      "ms": 3.4,
+      "ms": 4.7,
       "detalhe": ""
     },
     {
@@ -175,7 +175,7 @@
       "teste": "test_retomada_de_download",
       "descricao": "Range/206: sem isso, queda de internet recomeça o download.",
       "estado": "passou",
-      "ms": 2.7,
+      "ms": 2.2,
       "detalhe": ""
     },
     {
@@ -184,7 +184,7 @@
       "teste": "test_todos_os_pacotes_publicados_baixam",
       "descricao": "",
       "estado": "passou",
-      "ms": 3.9,
+      "ms": 4.0,
       "detalhe": ""
     },
     {
@@ -193,7 +193,7 @@
       "teste": "test_codigo_correto_passa_limpo",
       "descricao": "",
       "estado": "passou",
-      "ms": 0.5,
+      "ms": 1.2,
       "detalhe": ""
     },
     {
@@ -220,7 +220,7 @@
       "teste": "test_ip_privado_e_preservado",
       "descricao": "Redigir 127.0.0.1 só atrapalharia a leitura do relatório.",
       "estado": "passou",
-      "ms": 0.7,
+      "ms": 0.8,
       "detalhe": ""
     },
     {
@@ -238,7 +238,7 @@
       "teste": "test_nenhum_arquivo_do_repositorio_contem_segredo",
       "descricao": "O teste que torna seguro publicar isto.",
       "estado": "passou",
-      "ms": 24.2,
+      "ms": 67.5,
       "detalhe": ""
     },
     {
@@ -274,7 +274,7 @@
       "teste": "test_backup_de_mundo_nao_vai_para_nuvem_de_terceiros",
       "descricao": "",
       "estado": "passou",
-      "ms": 0.3,
+      "ms": 0.2,
       "detalhe": ""
     },
     {
@@ -292,7 +292,7 @@
       "teste": "test_pasta_publica_nao_expoe_dado_de_jogador",
       "descricao": "Só pacote de mods e backup podem estar publicados por HTTP.",
       "estado": "passou",
-      "ms": 1.4,
+      "ms": 0.2,
       "detalhe": ""
     },
     {
@@ -301,7 +301,7 @@
       "teste": "test_whitelist_ligada",
       "descricao": "Regressão real: o jogo regerou o server.properties e voltou a",
       "estado": "passou",
-      "ms": 0.1,
+      "ms": 0.2,
       "detalhe": ""
     },
     {
@@ -319,7 +319,7 @@
       "teste": "test_exatamente_uma_instancia_de_jogo",
       "descricao": "As duas instâncias dividem a porta: nunca podem rodar juntas.",
       "estado": "passou",
-      "ms": 15.4,
+      "ms": 15.3,
       "detalhe": ""
     },
     {
@@ -328,7 +328,7 @@
       "teste": "test_exclusao_mutua_declarada_nos_dois_sentidos",
       "descricao": "Conflicts= precisa existir dos dois lados; só um lado não protege.",
       "estado": "passou",
-      "ms": 17.5,
+      "ms": 17.8,
       "detalhe": ""
     },
     {
@@ -337,7 +337,7 @@
       "teste": "test_limite_de_memoria_preservado",
       "descricao": "Regressão real: apagar um drop-in removeu o MemoryHigh sem aviso.",
       "estado": "passou",
-      "ms": 8.7,
+      "ms": 8.9,
       "detalhe": ""
     },
     {
@@ -355,7 +355,7 @@
       "teste": "test_servicos_de_apoio_ativos",
       "descricao": "Bot e servidor de downloads precisam estar sempre no ar.",
       "estado": "passou",
-      "ms": 14.4,
+      "ms": 14.1,
       "detalhe": ""
     },
     {
@@ -373,7 +373,7 @@
       "teste": "test_conjunto_mapeado_existe_no_disco",
       "descricao": "",
       "estado": "passou",
-      "ms": 1.0,
+      "ms": 1.2,
       "detalhe": ""
     },
     {
@@ -382,7 +382,7 @@
       "teste": "test_molde_existe_para_mundo_resetavel",
       "descricao": "Mundos de partida precisam poder voltar ao estado inicial.",
       "estado": "passou",
-      "ms": 0.4,
+      "ms": 0.5,
       "detalhe": ""
     },
     {
